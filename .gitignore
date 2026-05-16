@@ -1,0 +1,56 @@
+# macOS
+.DS_Store
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging and build outputs
+build/
+dist/
+*.egg-info/
+
+# Test, coverage, and type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local notebooks and editor metadata
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Logs and local environment files
+*.log
+.env
+.env.*
+
+# Temporary/intermediate files
+tmp/
+temp/
+*.tmp
+tmp.jsonl
+
+# Common ASR/audio/model artifacts that are too large or machine-local
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.mp4
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+models/
+checkpoints/
+outputs/
+artifacts/
